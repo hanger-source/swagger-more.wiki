@@ -12,3 +12,8 @@
   - [Springfox扩展](https://github.com/uhfun/swagger-more/wiki/Implements#springfox%E6%89%A9%E5%B1%95)
   - [SpringMVC扩展
 ](https://github.com/uhfun/swagger-more/wiki/Implements#springmvc%E6%89%A9%E5%B1%95)
+- [FAQ](https://github.com/uhfun/swagger-more/wiki/FAQ)
+  - [页面请求404
+](https://github.com/uhfun/swagger-more/wiki/FAQ#%E9%A1%B5%E9%9D%A2%E8%AF%B7%E6%B1%82404)
+  - [找不到bean异常
+](https://github.com/uhfun/swagger-more/wiki/FAQ#%E6%89%BE%E4%B8%8D%E5%88%B0bean%E5%BC%82%E5%B8%B8)
