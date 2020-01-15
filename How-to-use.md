@@ -1,4 +1,14 @@
 ### 引入依赖
+> SNAPSHOT版本
+```xml
+<repositories>
+    <repository>
+        <id>oss</id>
+        <name>nexus-snapshots</name>
+        <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
+    </repository>
+</repositories>
+```
 1. 在Api模块中引入注解的依赖
 ```xml
 <dependency>
