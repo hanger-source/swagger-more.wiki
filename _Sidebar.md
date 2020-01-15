@@ -1,6 +1,7 @@
 - [Home](https://github.com/uhfun/swagger-more/wiki)
   - [关于项目](https://github.com/uhfun/swagger-more/wiki#%E5%85%B3%E4%BA%8E%E9%A1%B9%E7%9B%AE)
   - [版本迭代](https://github.com/uhfun/swagger-more/wiki#%E7%89%88%E6%9C%AC%E8%BF%AD%E4%BB%A3)
+  - [版权信息](https://github.com/uhfun/swagger-more/wiki#%E7%89%88%E6%9D%83%E4%BF%A1%E6%81%AF)
 - [How to use](https://github.com/uhfun/swagger-more/wiki/How-to-use)
   - [引入依赖](https://github.com/uhfun/swagger-more/wiki/How-to-use#%E5%BC%95%E5%85%A5%E4%BE%9D%E8%B5%96)
   - [添加配置](https://github.com/uhfun/swagger-more/wiki/How-to-use#%E6%B7%BB%E5%8A%A0%E9%85%8D%E7%BD%AE)
