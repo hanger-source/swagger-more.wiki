@@ -26,7 +26,7 @@ com.github.uhfun.swagger.springfox.ModelExtendsBuilder
 ```
 
 ### SpringMVC扩展
-生成RequestMapping, 暴露http接口
+根据Dubbo Service以及文档注解信息生成RequestMapping, 暴露http接口
 ```java
 com.github.uhfun.swagger.webmvc.DubboHandlerMethod
 com.github.uhfun.swagger.webmvc.DubboHandlerMethodMapping
